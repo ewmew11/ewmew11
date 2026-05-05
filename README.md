@@ -81,7 +81,7 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ewmew11&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ewmew11&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" height="160"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ewmew11&theme=tokyonight" height="160"/>
 </p>
 
 ---
