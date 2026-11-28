@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Mew</h1>
 
 <p align="center">
-<b>Full-Stack Engineer · TypeScript · E-commerce & Logistics</b><br/>
+<b>Full-Stack Engineer · TypeScript · Web Apps, APIs & AI Tooling</b><br/>
 Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
 </p>
 
@@ -14,13 +14,13 @@ Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
 
 ## About Me
 
-Full-stack engineer with 7 years of experience. I work mostly in TypeScript, from the database to the browser, on cross-border e-commerce and logistics systems.
+Full-stack engineer with 7 years of experience building web and mobile apps end to end. I work mostly in TypeScript, from the database to the browser: APIs, dashboards, payments, third-party integrations and AI tooling.
 
 ### What I'm working on
 
-- 🚀 Core platform services at **CloudCommerce (FastShip)**: checkout, payments, shipment tracking, carrier integrations
-- 🧩 **shipkit-mcp**, an open source MCP server for shipping rates, HS codes and landed cost
-- 📦 Side projects: **Connex** (multi-tenant logistics and order management) and **SuperSix** (game credit top-up platform)
+- 🚀 Core platform services at **CloudCommerce (FastShip)**: checkout, payments, orders, integrations
+- 🧩 **shipkit-mcp**, an open source MCP server for AI agents, built with Bun, Elysia and the MCP SDK
+- 📦 Side projects: **Connex** (multi-tenant order management SaaS) and **SuperSix** (game credit top-up platform)
 - 🐍 Experimenting with Python and FastAPI
 
 ### Reach me
@@ -79,8 +79,8 @@ Full-stack engineer with 7 years of experience. I work mostly in TypeScript, fro
 
 | Project | Description | Stack |
 |---|---|---|
-| **shipkit-mcp** | Open source MCP server for shipping rates, HS codes and landed cost | Bun · Elysia · MCP SDK |
-| **Connex** | Multi-tenant logistics & order management SaaS. Integrates Shopify, eBay, FastShip API | NestJS · Prisma · PostgreSQL · Vite |
+| **shipkit-mcp** | Open source MCP server that lets AI agents call real APIs | Bun · Elysia · MCP SDK |
+| **Connex** | Multi-tenant order management SaaS. Integrates Shopify, eBay and carrier APIs | NestJS · Prisma · PostgreSQL · Vite |
 | **SuperSix** | B2B game credit topup platform with reseller portal & customer storefront | Bun · ElysiaJS · Eden Query · React 19 · Astro |
 
 ---
