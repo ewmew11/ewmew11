@@ -18,9 +18,9 @@ Full-stack engineer with 7 years of experience building web and mobile apps end 
 
 ### What I'm working on
 
-- 🚀 Core platform services at **CloudCommerce (FastShip)**: checkout, payments, orders, integrations
+- 🚀 Full-stack work across several projects at **CloudCommerce (FastShip)**, including **Connex**, a multi-tenant order management SaaS: checkout, payments, orders, integrations
 - 🧩 **shipkit-mcp**, an open source MCP server for AI agents, built with Bun, Elysia and the MCP SDK
-- 📦 Side projects: **Connex** (multi-tenant order management SaaS) and **SuperSix** (game credit top-up platform)
+- 🎮 **SuperSix**, a game credit top-up platform
 - 🐍 Experimenting with Python and FastAPI
 
 ### Reach me
@@ -79,8 +79,8 @@ Full-stack engineer with 7 years of experience building web and mobile apps end 
 
 | Project | Description | Stack |
 |---|---|---|
+| **Connex** (CloudCommerce) | Multi-tenant order management SaaS. Integrates Shopify, eBay and carrier APIs | NestJS · Prisma · PostgreSQL · Vite |
 | **shipkit-mcp** | Open source MCP server that lets AI agents call real APIs | Bun · Elysia · MCP SDK |
-| **Connex** | Multi-tenant order management SaaS. Integrates Shopify, eBay and carrier APIs | NestJS · Prisma · PostgreSQL · Vite |
 | **SuperSix** | B2B game credit topup platform with reseller portal & customer storefront | Bun · ElysiaJS · Eden Query · React 19 · Astro |
 
 ---
