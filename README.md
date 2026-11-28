@@ -1,28 +1,35 @@
 <h1 align="center">Hi there 👋, I'm Mew</h1>
 
 <p align="center">
-  <b>Full-Stack Developer · Logistics SaaS · Game Platform Engineering</b><br/>
-  Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
+<b>Full-Stack Engineer · TypeScript · E-commerce & Logistics</b><br/>
+Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
 </p>
 
 <p align="center">
-  <a href="https://fastship.co"><img src="https://img.shields.io/badge/FastShip-003087?style=flat-square&logoColor=white" /></a>
-  <a href="https://cloudcommerce.co"><img src="https://img.shields.io/badge/CloudCommerce-6366F1?style=flat-square&logoColor=white" /></a>
+<a href="https://fastship.co"><img src="https://img.shields.io/badge/FastShip-003087?style=flat-square&logoColor=white" /></a>
+<a href="https://cloudcommerce.co"><img src="https://img.shields.io/badge/CloudCommerce-6366F1?style=flat-square&logoColor=white" /></a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🚀 Working at **FastShip** (logistics API) & **CloudCommerce** (e-commerce platform)
-- 📦 Building **Connex** — multi-tenant logistics & order management SaaS
-- 🎮 Building **SuperSix** — B2B game credit topup platform
-- ☁️ Deployed on **AWS Lightsail** (ap-southeast-1, Singapore)
-- 🔗 Integrating Shopify, eBay, FastShip API, and kbiz
+Full-stack engineer with 7 years of experience. I work mostly in TypeScript, from the database to the browser, on cross-border e-commerce and logistics systems.
+
+### What I'm working on
+
+- 🚀 Core platform services at **CloudCommerce (FastShip)**: checkout, payments, shipment tracking, carrier integrations
+- 🧩 **shipkit-mcp**, an open source MCP server for shipping rates, HS codes and landed cost
+- 📦 Side projects: **Connex** (multi-tenant logistics and order management) and **SuperSix** (game credit top-up platform)
+- 🐍 Experimenting with Python and FastAPI
+
+### Reach me
+
+- 📧 ewmew11@gmail.com
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Backend
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
@@ -68,28 +75,29 @@
 
 ---
 
-## 🔥 Projects
+## Projects
 
 | Project | Description | Stack |
 |---|---|---|
+| **shipkit-mcp** | Open source MCP server for shipping rates, HS codes and landed cost | Bun · Elysia · MCP SDK |
 | **Connex** | Multi-tenant logistics & order management SaaS. Integrates Shopify, eBay, FastShip API | NestJS · Prisma · PostgreSQL · Vite |
 | **SuperSix** | B2B game credit topup platform with reseller portal & customer storefront | Bun · ElysiaJS · Eden Query · React 19 · Astro |
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ewmew11&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ewmew11&theme=tokyonight" height="160"/>
+<img src="https://streak-stats.demolab.com?user=ewmew11&theme=tokyonight&hide_border=true" height="160"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ewmew11&theme=tokyonight" height="160"/>
 </p>
 
 ---
 
 <p align="center">
-  <i>🤝 Open to interesting project collaborations and opportunities!</i>
+<i>🤝 Open to interesting project collaborations and opportunities!</i>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ewmew11&color=blueviolet&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=ewmew11&color=blueviolet&style=flat-square&label=Profile+Views" />
 </p>
