@@ -2,7 +2,7 @@
 
 <p align="center">
 <b>Full-Stack Engineer · NestJS · React · Web Apps, APIs & AI Tooling</b><br/>
-Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
+Working at <b>FastShip</b> & <b>CloudCommerce</b>
 </p>
 
 <p align="center">
@@ -14,13 +14,13 @@ Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
 
 ## About Me
 
-Full-stack engineer with 7 years of experience building web and mobile apps end to end. I build with frameworks like NestJS, Elysia.js, React and Next.js, from the database to the browser: APIs, dashboards, payments, third-party integrations and AI tooling.
+Full-stack engineer with 7 years of experience building web and mobile apps end to end. I work with frameworks like NestJS, Elysia.js, React and Next.js, from the database to the browser: APIs, dashboards, payments, third-party integrations and AI tooling.
 
-### What I'm working on
+### What I do
 
-- 🚀 Full-stack work across several projects at **CloudCommerce (FastShip)**, including **Connex**, a multi-tenant order management SaaS: checkout, payments, orders, integrations
-- 🧩 **shipkit-mcp**, an open source MCP server for AI agents, built with Bun, Elysia and the MCP SDK
-- 🎮 **SuperSix**, my personal project: a game credit top-up platform
+- 🚀 Full-stack engineer at **CloudCommerce (FastShip)**, working across several projects including **Connex**: checkout, payments, orders and integrations
+- 🧩 Personal project **shipkit-mcp**: an MCP server built with Bun, Elysia and the MCP SDK
+- 🎮 Personal project **SuperSix**: built with Bun, Elysia, React and Astro
 - 🐍 Experimenting with Python and FastAPI
 
 ### Reach me
@@ -77,11 +77,11 @@ Full-stack engineer with 7 years of experience building web and mobile apps end 
 
 ## Projects
 
-| Project | Description | Stack |
+| Project | What I worked on | Stack |
 |---|---|---|
-| **Connex** (CloudCommerce) | Multi-tenant order management SaaS. Integrates Shopify, eBay and carrier APIs | NestJS · Prisma · PostgreSQL · Vite |
-| **shipkit-mcp** | Open source MCP server that lets AI agents call real APIs | Bun · Elysia · MCP SDK |
-| **SuperSix** (personal) | B2B game credit topup platform with reseller portal & customer storefront | Bun · ElysiaJS · Eden Query · React 19 · Astro |
+| **Connex** (CloudCommerce) | Order management app with Shopify, eBay and carrier API integrations | NestJS · Prisma · PostgreSQL · Vite |
+| **shipkit-mcp** (personal) | MCP server that exposes API tools to AI agents | Bun · Elysia · MCP SDK |
+| **SuperSix** (personal) | Reseller portal and customer storefront | Bun · ElysiaJS · Eden Query · React 19 · Astro |
 
 ---
 
@@ -95,7 +95,7 @@ Full-stack engineer with 7 years of experience building web and mobile apps end 
 ---
 
 <p align="center">
-<i>🤝 Open to interesting project collaborations and opportunities!</i>
+<i>Open to new opportunities and collaborations.</i>
 </p>
 
 <p align="center">
