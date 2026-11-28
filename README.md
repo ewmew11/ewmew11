@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Mew</h1>
 
 <p align="center">
-<b>Full-Stack Engineer · TypeScript · Web Apps, APIs & AI Tooling</b><br/>
+<b>Full-Stack Engineer · NestJS · React · Web Apps, APIs & AI Tooling</b><br/>
 Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
 </p>
 
@@ -14,7 +14,7 @@ Building production systems at <b>FastShip</b> & <b>CloudCommerce</b>
 
 ## About Me
 
-Full-stack engineer with 7 years of experience building web and mobile apps end to end. I work mostly in TypeScript, from the database to the browser: APIs, dashboards, payments, third-party integrations and AI tooling.
+Full-stack engineer with 7 years of experience building web and mobile apps end to end. I build with frameworks like NestJS, Elysia.js, React and Next.js, from the database to the browser: APIs, dashboards, payments, third-party integrations and AI tooling.
 
 ### What I'm working on
 
